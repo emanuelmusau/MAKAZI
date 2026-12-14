@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Makazi | Create Account</title>
+    <meta
+      name="description"
+      content="Sign up for Makazi property management."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="auth.css" />
+  </head>
+  <body class="auth-page">
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-header">
+          <div class="brand-icon-large">
+            <span>M</span>
+          </div>
+          <h1>Get Started</h1>
+          <p>Choose your account type</p>
+        </div>
+
+        <div id="roleSelection" class="role-selection">
+          <button
+            type="button"
+            class="role-card"
+            onclick="selectRole('landlord')"
+          >
+            <div class="role-icon">🏢</div>
+            <h3>Landlord</h3>
+            <p>Manage properties and tenants</p>
+          </button>
+          <button
+            type="button"
+            class="role-card"
+            onclick="selectRole('tenant')"
+          >
+            <div class="role-icon">👤</div>
+            <h3>Tenant</h3>
+            <p>Manage your rental account</p>
+          </button>
+        </div>
+
+        <form class="auth-form hidden" id="signupForm">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="John Doe"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email">Email Address</label>
+            <input
+              type="email"
+              id="signup-email"
+              name="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input
+              type="password"
+              id="signup-password"
+              name="password"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirmPassword"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <div class="form-group hidden" id="landlordFields">
+            <label for="company">Company/Property Name</label>
+            <input
+              type="text"
+              id="company"
+              name="company"
+              placeholder="Your property management name"
+            />
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" name="terms" required />
+            <span>I agree to the Terms of Service</span>
+          </label>
+
+          <button type="submit" class="btn-submit">Create Account</button>
+
+          <button type="button" class="btn-back" onclick="goBack()">
+            Back
+          </button>
+        </form>
+
+        <div class="auth-footer">
+          <p>Already have an account? <a href="login.html">Sign in here</a></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="auth.js"></script>
+  </body>
+</html>

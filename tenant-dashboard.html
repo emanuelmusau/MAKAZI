@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Makazi | Tenant Dashboard</title>
+    <meta
+      name="description"
+      content="Manage your rental account with Makazi."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon-small">M</div>
+          <span>Makazi</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item active">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">📄</span>
+            <span>Lease</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">💰</span>
+            <span>Payments</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">📋</span>
+            <span>Requests</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">📨</span>
+            <span>Messages</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="btn-logout" onclick="logout()">Sign Out</button>
+        </div>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <div class="header-title">
+            <h1>Tenant Portal</h1>
+          </div>
+          <div class="header-actions">
+            <button class="btn-icon">🔔</button>
+            <button class="btn-icon">⚙️</button>
+            <div class="user-profile">
+              <div class="avatar">T</div>
+              <div class="profile-info">
+                <p class="profile-name">Tenant</p>
+                <p class="profile-role">Renter</p>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="dashboard-content">
+          <h1>Welcome</h1>
+
+          <div class="stats-grid tenant-stats">
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Rent Status</span>
+                <span class="stat-icon">📅</span>
+              </div>
+              <p class="stat-value">-</p>
+              <p class="stat-change">No lease assigned</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Next Payment</span>
+                <span class="stat-icon">💳</span>
+              </div>
+              <p class="stat-value">-</p>
+              <p class="stat-change">Not scheduled</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Property</span>
+                <span class="stat-icon">🏠</span>
+              </div>
+              <p class="stat-value">-</p>
+              <p class="stat-change">Pending assignment</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Documents</span>
+                <span class="stat-icon">📑</span>
+              </div>
+              <p class="stat-value">0</p>
+              <p class="stat-change">None available</p>
+            </div>
+          </div>
+
+          <div class="dashboard-sections">
+            <section class="dashboard-section">
+              <div class="section-header">
+                <h2>Recent Payments</h2>
+                <button class="btn-link">View All →</button>
+              </div>
+              <div class="empty-state">
+                <p>No payment history</p>
+              </div>
+            </section>
+
+            <section class="dashboard-section">
+              <div class="section-header">
+                <h2>Maintenance Requests</h2>
+                <button class="btn-link">View All →</button>
+              </div>
+              <div class="empty-state">
+                <p>No requests yet</p>
+                <button class="btn-primary-small">Submit Request</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

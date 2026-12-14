@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Makazi | Landlord Dashboard</title>
+    <meta
+      name="description"
+      content="Manage your properties and tenants with Makazi."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="sidebar-brand">
+          <div class="brand-icon-small">M</div>
+          <span>Makazi</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="#" class="nav-item active">
+            <span class="icon">📊</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">🏠</span>
+            <span>Properties</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">👥</span>
+            <span>Tenants</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">💰</span>
+            <span>Finances</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">📋</span>
+            <span>Maintenance</span>
+          </a>
+          <a href="#" class="nav-item">
+            <span class="icon">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="btn-logout" onclick="logout()">Sign Out</button>
+        </div>
+      </aside>
+
+      <main class="dashboard-main">
+        <header class="dashboard-header">
+          <div class="header-search">
+            <input
+              type="text"
+              placeholder="Search properties, tenants..."
+              class="search-input"
+            />
+          </div>
+          <div class="header-actions">
+            <button class="btn-icon">🔔</button>
+            <button class="btn-icon">⚙️</button>
+            <div class="user-profile">
+              <div class="avatar">L</div>
+              <div class="profile-info">
+                <p class="profile-name">Landlord</p>
+                <p class="profile-role">Property Owner</p>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <div class="dashboard-content">
+          <h1>Dashboard</h1>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Total Revenue</span>
+                <span class="stat-icon">💰</span>
+              </div>
+              <p class="stat-value">$0</p>
+              <p class="stat-change">0% this month</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Active Properties</span>
+                <span class="stat-icon">🏠</span>
+              </div>
+              <p class="stat-value">0</p>
+              <p class="stat-change">Add your first property</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Active Tenants</span>
+                <span class="stat-icon">👥</span>
+              </div>
+              <p class="stat-value">0</p>
+              <p class="stat-change">No tenants yet</p>
+            </div>
+            <div class="stat-box">
+              <div class="stat-header">
+                <span class="stat-label">Pending Requests</span>
+                <span class="stat-icon">📋</span>
+              </div>
+              <p class="stat-value">0</p>
+              <p class="stat-change">All caught up</p>
+            </div>
+          </div>
+
+          <div class="dashboard-sections">
+            <section class="dashboard-section">
+              <div class="section-header">
+                <h2>Recent Properties</h2>
+                <button class="btn-link">View All →</button>
+              </div>
+              <div class="empty-state">
+                <p>No properties yet</p>
+                <button class="btn-primary-small" onclick="addProperty()">
+                  Add Property
+                </button>
+              </div>
+            </section>
+
+            <section class="dashboard-section">
+              <div class="section-header">
+                <h2>Recent Tenants</h2>
+                <button class="btn-link">View All →</button>
+              </div>
+              <div class="empty-state">
+                <p>No tenants yet</p>
+                <button class="btn-primary-small" onclick="addTenant()">
+                  Add Tenant
+                </button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
